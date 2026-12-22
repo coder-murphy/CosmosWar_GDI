@@ -55,3 +55,8 @@
 ***←/→*****：**工厂模式下切换建造单位（建造时需要看窗口左下角钱够不够）
 
 #### Respect！ good game！good luck！
+
+## License
+
+本项目采用 [MITNC-1.0（MIT + NO CLAUDE）](LICENSE) 协议：MIT 式的宽松授权，
+但明确排除 Anthropic, PBC 及其关联方使用本作品。
